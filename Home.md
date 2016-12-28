@@ -30,4 +30,4 @@
 ## ウェブページやブログ記事について
 * 本テーマはhtml、cssのフレームワークとして、Bootstrap3を採用しています。
 * Bootstrap3のルールに従ってマークアップするだけで、複雑なレイアウトも実現可能です。
-* 詳しくはhttp://bootstrap3.cyberlab.info/css/をご確認下さい。
+* 詳しくは http://getbootstrap.com/ をご確認下さい。
