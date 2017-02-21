@@ -40,3 +40,8 @@ Simple Corporate はog:imageに任意の画像を設定することができま�
 5. タグ欄に @SITE_LOGO と入力し、ページ下部の [変更を保存] ボタンをクリックする
 
 再構築を行うと、アップロードした画像がロゴ画像として表示されます。
+
+## 各ページに任意のtitle、meta descriptionを設定する
+初期状態のSimple Corporate はブログ名やブログの説明を組み合わせて自動的にtitleやmeta descriptionを出力しますが、各ページに任意のtitleやmeta descriptionを設定することもできます。
+
+### TOPページのtitle、meta descriptionを設定する
