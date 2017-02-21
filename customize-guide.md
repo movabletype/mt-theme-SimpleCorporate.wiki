@@ -41,7 +41,11 @@ Simple Corporate はog:imageに任意の画像を設定することができま�
 
 再構築を行うと、アップロードした画像がロゴ画像として表示されます。
 
-## 各ページに任意のtitle、meta descriptionを設定する
+## 各ページに任意のmeta descriptionを設定する
 初期状態のSimple Corporate はブログ名やブログの説明を組み合わせて自動的にtitleやmeta descriptionを出力しますが、各ページに任意のtitleやmeta descriptionを設定することもできます。
 
-### TOPページのtitle、meta descriptionを設定する
+### TOPページのmeta descriptionを設定する
+「インデックスページ」テンプレートの「meta description」フィールドに入力されている文字が優先されて出力されます。入力されていない場合は、ブログの「説明」が出力されます。
+
+### 記事に個別のmeta descriptionを設定する
+記事編集画面の「記事用 meta description」フィールドに入力されている文字が優先されて出力されます。入力されていない場合は、記事本文から120文字抽出されたものが出力されます。
